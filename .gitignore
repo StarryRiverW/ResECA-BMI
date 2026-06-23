@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# PyInstaller / release outputs
+build/
+dist/
+release/
+*.spec.bak
+
+# Android / Gradle generated files
+.gradle/
+.kotlin/
+local.properties
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+runs/
+results/
+*.pt
+*.onnx

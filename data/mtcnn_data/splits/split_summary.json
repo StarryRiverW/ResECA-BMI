@@ -1,0 +1,15 @@
+{
+  "preprocessed_csv_path": "data/mtcnn_data/mtcnn_faces_metadata.csv",
+  "preprocessed_faces_dir": "data/mtcnn_data/mtcnn_faces",
+  "split_output_dir": "data/mtcnn_data/splits",
+  "val_ratio": 0.2,
+  "test_ratio": 0.1,
+  "seed": 42,
+  "total_samples": 10223,
+  "train_samples": 7157,
+  "val_samples": 2044,
+  "test_samples": 1022,
+  "train_csv": "data/mtcnn_data/splits/train.csv",
+  "val_csv": "data/mtcnn_data/splits/val.csv",
+  "test_csv": "data/mtcnn_data/splits/test.csv"
+}

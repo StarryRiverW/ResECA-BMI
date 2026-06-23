@@ -1,0 +1,11 @@
+input_records=19076
+accepted_faces=10303
+rejected_regions=23541
+rejected_reasons:
+  face_not_found: 18609
+  metadata_incomplete: 2218
+  landmark_check_failed: 1224
+  multiple_faces: 770
+  bmi_out_of_range: 411
+  too_blurry: 308
+  low_quality_face_box: 1
